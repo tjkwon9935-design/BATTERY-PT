@@ -1,0 +1,22 @@
+# BATTERY v1.0.2 — classic ballpark x vintage uniform theme
+[theme]
+primaryColor = "#22355E"
+backgroundColor = "#FBF8F1"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#26314A"
+font = "sans serif"
+borderColor = "#E5DCC8"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#123B2A"
+secondaryBackgroundColor = "#0C2B1E"
+textColor = "#F3EDE0"
+primaryColor = "#22355E"
+borderColor = "#E5DCC8"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
