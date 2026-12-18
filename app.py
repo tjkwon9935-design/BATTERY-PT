@@ -53,7 +53,11 @@ with st.sidebar:
         '<div class="dr-brand-sub2">PLAYER INTELLIGENCE</div></div></div>'
     )
     if is_demo_mode():
-        st.warning(DEMO_BANNER, icon="⚾")
+        st.html(
+            '<div style="background:#FFF3C4;color:#4A3F00;border-left:5px solid #C0392B;'
+            'border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.6;'
+            f'margin-bottom:10px;">⚾ {DEMO_BANNER}</div>'
+        )
         if st.button("시연 데이터 초기화", use_container_width=True):
             ensure_demo_database(force=True)
             st.rerun()

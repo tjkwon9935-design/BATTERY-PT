@@ -1429,7 +1429,8 @@ header[data-testid="stHeader"] { background:transparent; }
 .stApp [class*="st-key-ai-report-body"] li { line-height:1.75; }
 @media (max-width: 900px) { .dr-ai-principle { grid-template-columns:1fr; } }
 
-"""
-
 [data-testid="stSidebarContent"] [data-testid="stAlert"] { background:#FFF3C4 !important; }
 [data-testid="stSidebarContent"] [data-testid="stAlert"] * { color:#4A3F00 !important; }
+
+"""
+
